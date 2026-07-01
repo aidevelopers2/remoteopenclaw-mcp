@@ -1,0 +1,23 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.aidevelopers2/remoteopenclaw-mcp",
+  "description": "Search 13,870+ MCP servers, 4,384+ agent skills, and plugins from your terminal or agent.",
+  "title": "Remote OpenClaw",
+  "websiteUrl": "https://www.remoteopenclaw.com/mcp-server",
+  "repository": {
+    "url": "https://github.com/aidevelopers2/remoteopenclaw-mcp",
+    "source": "github"
+  },
+  "version": "0.2.1",
+  "packages": [
+    {
+      "registryType": "npm",
+      "registryBaseUrl": "https://registry.npmjs.org",
+      "identifier": "remoteopenclaw",
+      "version": "0.2.1",
+      "transport": {
+        "type": "stdio"
+      }
+    }
+  ]
+}

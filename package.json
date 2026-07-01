@@ -1,6 +1,7 @@
 {
   "name": "remoteopenclaw",
-  "version": "0.2.0",
+  "version": "0.2.1",
+  "mcpName": "io.github.aidevelopers2/remoteopenclaw-mcp",
   "description": "Search Remote OpenClaw (13,870+ MCP servers, 4,384+ agent skills, and plugins) from your terminal or AI agent. Works as a CLI (npx remoteopenclaw search <query>) and as an MCP server.",
   "type": "module",
   "bin": {
