@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "remoteopenclaw": {
+      "command": "npx",
+      "args": ["-y", "remoteopenclaw"]
+    }
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "name": "remoteopenclaw",
+  "version": "0.2.1",
+  "description": "Search 13,870+ MCP servers, 4,384+ agent skills, and plugins from your agent or terminal. No API key required.",
+  "author": {
+    "name": "Remote OpenClaw",
+    "email": "info@aidevelopers.tech",
+    "url": "https://github.com/aidevelopers2"
+  },
+  "homepage": "https://www.remoteopenclaw.com/mcp-server",
+  "repository": "https://github.com/aidevelopers2/remoteopenclaw-mcp",
+  "license": "MIT",
+  "logo": "assets/logo-400.png",
+  "keywords": ["mcp", "search", "directory", "claude-code", "skills", "plugins"],
+  "mcpServers": "./.mcp.json"
+}
