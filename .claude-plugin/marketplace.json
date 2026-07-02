@@ -1,0 +1,14 @@
+{
+  "name": "remoteopenclaw",
+  "owner": {
+    "name": "Remote OpenClaw",
+    "email": "info@aidevelopers.tech"
+  },
+  "plugins": [
+    {
+      "name": "remoteopenclaw",
+      "source": "./",
+      "description": "Search 13,870+ MCP servers, 4,384+ agent skills, and plugins from inside your agent. No API key required."
+    }
+  ]
+}
