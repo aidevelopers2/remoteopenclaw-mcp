@@ -1,5 +1,7 @@
 # Remote OpenClaw MCP Server
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-aidevelopers2-remoteopenclaw-mcp-c2674348/badge.svg)](https://www.tensorblock.co/mcp/servers/github-aidevelopers2-remoteopenclaw-mcp-c2674348)
+
 An MCP server that lets any AI agent — **Claude Code, OpenClaw, Hermes, Codex, Cursor** — search [Remote OpenClaw](https://www.remoteopenclaw.com) directly from your editor: a directory of **13,870+ MCP servers, 4,384+ agent skills, and plugins**.
 
 Instead of opening a browser to find a tool, your agent can just search the directory for you and hand back install commands.
